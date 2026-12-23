@@ -1,0 +1,10 @@
+name: ara3989
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Credit & Score Guide — interactive guide to credit & score with worked examples, common traps and frequently asked questions (ARA 3989, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3989:
+    main: src/main.cr
