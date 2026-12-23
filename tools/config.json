@@ -1,0 +1,33 @@
+{
+ "n": 3989,
+ "name": "Credit & Score Guide",
+ "function": "interactive guide to credit & score with worked examples, common traps and frequently asked questions",
+ "palette": "#bef264",
+ "layout": "ledger",
+ "port": 39890,
+ "defaults": [
+  1000.0,
+  2.5,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1344.89,
+  344.89,
+  120.0,
+  1300.0
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 10 L100 24 V58 #bef264100 86 82 102 60 112 #bef26438 102 20 86 20 58 V24Z\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"8\"/><path d=\"M42 60 L55 73 L80 46\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
